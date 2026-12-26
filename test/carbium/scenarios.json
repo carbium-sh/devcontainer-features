@@ -1,0 +1,19 @@
+{
+    "pinned_version": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "carbium": {
+                "version": "0.2.7"
+            }
+        }
+    },
+    "pinned_version_alpine": {
+        "image": "mcr.microsoft.com/devcontainers/base:alpine",
+        "remoteUser": "vscode",
+        "features": {
+            "carbium": {
+                "version": "v0.2.7"
+            }
+        }
+    }
+}

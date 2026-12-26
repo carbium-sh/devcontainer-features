@@ -1,0 +1,18 @@
+{
+    "id": "carbium",
+    "version": "1.0.0",
+    "name": "Carbium CLI",
+    "description": "Installs carbium, the command line for Carbium's Solana RPC, DAS, WebSocket, quote and webhook services.",
+    "documentationURL": "https://github.com/carbium-sh/devcontainer-features/tree/main/src/carbium",
+    "licenseURL": "https://github.com/carbium-sh/devcontainer-features/blob/main/LICENSE",
+    "keywords": ["carbium", "solana", "cli", "rpc"],
+    "options": {
+        "version": {
+            "type": "string",
+            "proposals": ["latest"],
+            "default": "latest",
+            "description": "The carbium version to install, for example 0.2.8, or latest for the latest release on npm."
+        }
+    },
+    "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
+}
